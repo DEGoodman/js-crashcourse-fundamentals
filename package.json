@@ -1,0 +1,17 @@
+{
+  "name": "js-crashcourse",
+  "version": "1.0.0",
+  "description": "Interactive JavaScript crash course for refreshing language fundamentals",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["javascript", "tutorial", "crash-course", "fundamentals"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
